@@ -1,7 +1,5 @@
 # secrets and private data: never commit
 .env
-bot.json
-discord.json
 settings.json
 files.json
 xp.json
