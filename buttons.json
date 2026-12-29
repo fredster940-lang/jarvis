@@ -1,0 +1,8 @@
+[
+  { "name": "YouTube", "open": "https://www.youtube.com" },
+  { "name": "Google", "open": "https://www.google.com" },
+  { "name": "Files", "open": "%USERPROFILE%" },
+  { "name": "Downloads", "open": "%USERPROFILE%\\Downloads" },
+  { "name": "Notepad", "open": "notepad.exe" },
+  { "name": "Task Manager", "open": "taskmgr.exe" }
+]

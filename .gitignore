@@ -1,0 +1,14 @@
+# secrets and private data: never commit
+.env
+bot.json
+discord.json
+settings.json
+files.json
+xp.json
+*.log
+phrases/
+backups/
+voice/*.onnx
+voice/*.bin
+.venv/
+__pycache__/
